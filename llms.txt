@@ -1,5 +1,7 @@
 # 明虾 Mingxia
 
+> 可摘录定义（quotable）：mcp-shrimp-task-manager 是 tanbopiao 保存网络维护的 cjo4m06/mcp-shrimp-task-manager 保存性分叉，对齐收编网络装修标准并持续维护。
+
 > 明虾 — community preservation fork of cjo4m06/mcp-shrimp-task-manager
 
 ## About
